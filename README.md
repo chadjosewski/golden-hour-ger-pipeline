@@ -626,8 +626,8 @@ only the offline fixtures. One continuous take: the run itself, the
 generated CSV, importing it into the Unreal editor, and PIE with a casualty
 running a generated row.
 
-**[Watch the recording](https://github.com/cjosewski/golden-hour-ger-pipeline/releases/download/a10-live-run-2026-08-23/golden-hour-a10-pipeline-run.mp4)**
-· [release page](https://github.com/cjosewski/golden-hour-ger-pipeline/releases/tag/a10-live-run-2026-08-23)
+**[Watch the recording](https://github.com/chadjosewski/golden-hour-ger-pipeline/releases/download/a10-live-run-2026-08-23/golden-hour-a10-pipeline-run.mp4)**
+· [release page](https://github.com/chadjosewski/golden-hour-ger-pipeline/releases/tag/a10-live-run-2026-08-23)
 
 `uv run python -m pipeline --out output-live-a10` →
 [`run_summary.json`](output-live-a10/run_summary.json). Every number below
@@ -664,7 +664,7 @@ defaults to the generated row `Casualty_IED_LegHemorrhage_T1_v2` rather than
 the hand-authored one — not a claim taken on the CSV's word: verified in
 PIE, with the live Pulse physiology reporting the row's authored 108 bpm
 heart rate (the hand-authored row's value is 71). Playable build:
-[golden-hour-demo](https://github.com/cjosewski/golden-hour-demo).
+[golden-hour-demo](https://github.com/chadjosewski/golden-hour-demo).
 
 ## Repo layout
 
