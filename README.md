@@ -15,6 +15,13 @@ casualty is backed by the open-source **Pulse Physiology Engine**, so a
 casualty's face, breathing and behaviour are a *live clinical readout* rather
 than scripted animation.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/charts/ger-dark.svg">
+  <img alt="Bar chart of three runs of 7 archetype rows: offline fixture 6 accepted and 1 escalated; live run August 18, 5 accepted and 2 escalated; recorded live run August 23, 6 accepted and 1 escalated." src="docs/charts/ger-light.svg" width="800">
+</picture>
+
+*From the three committed run summaries: [`output/`](output/run_summary.json) (offline fixture), [`output-live/`](output-live/run_summary.json) and [`output-live-a10/`](output-live-a10/run_summary.json). An escalated row never reaches the CSV.*
+
 ## Rubric map
 
 | Criterion | Where it is satisfied |
